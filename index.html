@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Physics Scatter Plot</title>
+    <title>Calculate and plot displacement</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
@@ -13,12 +13,26 @@
         <div>
             <form id="inputForm">
                 <label for="u">Initial velocity (u):</label>
-                <input type="number" id="u" name="u" step="any" required><br><br>
+                <input type="number" id="u" name="u" step="any" value="0" required><br><br>
+
                 <label for="a">Acceleration (a):</label>
-                <input type="number" id="a" name="a" step="any" required><br><br>
+                <input type="number" id="a" name="a" step="any" value="1.5" required><br><br>
+
                 <label for="t">Total time (t):</label>
-                <input type="number" id="t" name="t" step="any" required><br><br>
-                <input type="submit" value="Submit">
+                <input type="number" id="t" name="t" step="any" value="10" required><br><br>
+
+                <label for="s">Displacement (s):</label>
+                <input type="text" id="s" readonly><br><br>
+
+                <label for="interval">Number of samples:</label>
+                <select id="interval" name="interval">
+                    <option value="10" selected>10</option>
+                    <option value="20">20</option>
+                    <option value="50">50</option>
+                    <option value="100">100</option>
+                </select><br><br>
+
+                <input type="submit" value="Calculate">
             </form>
         </div>
         <div>
